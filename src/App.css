@@ -1,0 +1,26 @@
+.body {
+  font-family: sans-serif;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 20px;
+}
+
+.post {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+  background-color: #faf8f8;
+  border: 1px solid gray;
+  padding: 10px;
+}
+
+.tag {
+  background-color: #808080;
+  padding: 6px;
+  color: white;
+  border-radius: 8px;
+}
